@@ -1,0 +1,20 @@
+ # llms.txt
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Content-Type: text/html
+Preferred-Content: text/plain
+
+Site-Name: Cursed Text Generator
+Site-URL: https://cursedtextgen.bitbucket.io/
+Description: Generate glitch, zalgo, and weird unicode text instantly for social media and usernames.

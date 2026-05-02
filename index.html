@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="BvCscJXWrAhsdPsRcdykz2OsfMlAyg9SUdY5CkOw1GA" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cursed Text Generator - Create Glitch, Zalgo & Weird Unicode Text</title>
+
+<meta name="description" content="Use our cursed text generator to create glitch, Zalgo, and weird Unicode text instantly. Copy and paste for bios, usernames, memes, and social media.">
+<meta name="keywords" content="cursed text generator, zalgo text generator, glitch text, weird text generator, unicode text generator">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+
+<link rel="canonical" href="https://cursedtextgen.bitbucket.io/">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://cursedtextgen.bitbucket.io/">
+<link rel="alternate" hreflang="x-default" href="https://cursedtextgen.bitbucket.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cursed Text Generator - Create Glitch & Zalgo Text">
+<meta property="og:description" content="Generate cursed, glitch, and Zalgo text instantly. Copy Unicode text for social media, usernames, and memes.">
+<meta property="og:url" content="https://cursedtextgen.bitbucket.io/">
+<meta property="og:image" content="https://cursedtextgen.bitbucket.io/preview.png">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cursed Text Generator - Glitch & Zalgo Text Tool">
+<meta name="twitter:description" content="Create weird Unicode text instantly. Copy cursed text for bios, usernames, and memes.">
+<meta name="twitter:image" content="https://cursedtextgen.bitbucket.io/preview.png">
+
+<!-- Preconnect for performance -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Organization",
+"name": "Cursed Text Generator",
+"url": "https://cursedtextgen.bitbucket.io/",
+"logo": {
+"@type": "ImageObject",
+"url": "https://cursedtextgen.bitbucket.io/logo.png"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"name": "Home",
+"item": "https://cursedtextgen.bitbucket.io/"
+}
+]
+},
+{
+"@type": "Article",
+"headline": "Cursed Text Generator - Create Glitch and Zalgo Text",
+"description": "Generate glitch, Zalgo, and weird Unicode text instantly using a cursed text generator.",
+"image": "https://cursedtextgen.bitbucket.io/preview.png",
+"author": {
+"@type": "Person",
+"name": "Admin"
+},
+"publisher": {
+"@type": "Organization",
+"name": "Cursed Text Generator",
+"logo": {
+"@type": "ImageObject",
+"url": "https://cursedtextgen.bitbucket.io/logo.png"
+}
+},
+"datePublished": "2026-05-02",
+"dateModified": "2026-05-02",
+"mainEntityOfPage": "https://cursedtextgen.bitbucket.io/"
+},
+{
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "What is a cursed text generator?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "A cursed text generator converts normal text into distorted Unicode characters like glitch or Zalgo text."
+}
+},
+{
+"@type": "Question",
+"name": "Is cursed text safe?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Yes, cursed text is safe because it uses standard Unicode characters supported by most platforms."
+}
+},
+{
+"@type": "Question",
+"name": "Where can I use cursed text?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "You can use cursed text in social media bios, usernames, chat apps, and memes."
+}
+}
+]
+}
+]
+}
+</script>
+    <style>
+        :root {
+            --primary-color: #00ff00;
+            --primary-dark: #00cc00;
+            --secondary-color: #ff00ff;
+            --accent-color: #00ffff;
+            --bg-light: #f8f9fa;
+            --bg-white: #ffffff;
+            --text-dark: #1a1a1a;
+            --text-light: #666666;
+            --border-color: #e0e0e0;
+            --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --hover-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            
+            --bg-dark: #0a0e27;
+            --bg-dark-card: #1a1f3a;
+            --text-dark-light: #e0e0e0;
+            --text-dark-lighter: #a0a0a0;
+            --border-dark: #2a2f4a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            transition: var(--transition);
+        }
+
+        body.dark-mode {
+            background-color: var(--bg-dark);
+            color: var(--text-dark-light);
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: var(--bg-white);
+            border-bottom: 2px solid var(--border-color);
+            transition: var(--transition);
+            backdrop-filter: blur(10px);
+            background-color: rgba(255, 255, 255, 0.95);
+        }
+
+        body.dark-mode header {
+            background-color: rgba(10, 14, 39, 0.95);
+            border-bottom-color: var(--border-dark);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .theme-toggle {
+            width: 50px;
+            height: 50px;
+            border: 2px solid var(--primary-color);
+            background-color: transparent;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            transition: var(--transition);
+            color: var(--primary-color);
+        }
+
+        .theme-toggle:hover {
+            background-color: var(--primary-color);
+            color: var(--text-dark);
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+        }
+
+        body.dark-mode .theme-toggle:hover {
+            color: var(--bg-dark);
+        }
+
+        /* ===== MAIN CONTAINER ===== */
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            margin: 60px auto;
+            padding: 60px 40px;
+            background: linear-gradient(135deg, rgba(0, 255, 0, 0.1), rgba(0, 255, 255, 0.1));
+            border: 2px solid var(--primary-color);
+            border-radius: 16px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .hero {
+            background: linear-gradient(135deg, rgba(0, 255, 0, 0.05), rgba(0, 255, 255, 0.05));
+            border-color: var(--accent-color);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: repeating-linear-gradient(
+                0deg,
+                rgba(0, 255, 0, 0.03),
+                rgba(0, 255, 0, 0.03) 1px,
+                transparent 1px,
+                transparent 2px
+            );
+            pointer-events: none;
+            animation: scanlines 8s linear infinite;
+        }
+
+        @keyframes scanlines {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(10px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+        }
+
+        body.dark-mode h1 {
+            color: var(--accent-color);
+            text-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        body.dark-mode .hero-subtitle {
+            color: var(--text-dark-lighter);
+        }
+
+        /* ===== CURSED TEXT GENERATOR ===== */
+        .cursed-generator {
+            background: linear-gradient(135deg, rgba(0, 255, 0, 0.08), rgba(255, 0, 255, 0.08));
+            border: 2px solid var(--primary-color);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .cursed-generator {
+            background: linear-gradient(135deg, rgba(0, 255, 0, 0.05), rgba(255, 0, 255, 0.05));
+            border-color: var(--secondary-color);
+        }
+
+        .cursed-generator h3 {
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            font-size: 18px;
+        }
+
+        body.dark-mode .cursed-generator h3 {
+            color: var(--accent-color);
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--text-dark);
+        }
+
+        body.dark-mode .input-group label {
+            color: var(--text-dark-light);
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--primary-color);
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .input-group input {
+            background-color: var(--bg-dark-card);
+            border-color: var(--accent-color);
+            color: var(--text-dark-light);
+        }
+
+        .input-group input:focus {
+            outline: none;
+            box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+            border-color: var(--secondary-color);
+        }
+
+        body.dark-mode .input-group input:focus {
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+            border-color: var(--secondary-color);
+        }
+
+        .style-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .style-buttons {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .style-btn {
+            padding: 10px;
+            border: 2px solid var(--border-color);
+            background-color: transparent;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 12px;
+            transition: var(--transition);
+            color: var(--text-dark);
+        }
+
+        body.dark-mode .style-btn {
+            border-color: var(--border-dark);
+            color: var(--text-dark-light);
+        }
+
+        .style-btn:hover,
+        .style-btn.active {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            color: var(--text-dark);
+            box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+        }
+
+        body.dark-mode .style-btn.active {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+            color: var(--bg-dark);
+            box-shadow: 0 0 15px rgba(255, 0, 255, 0.5);
+        }
+
+        .output-group {
+            margin-bottom: 20px;
+        }
+
+        .output-box {
+            min-height: 60px;
+            padding: 15px;
+            border: 2px dashed var(--primary-color);
+            border-radius: 8px;
+            word-wrap: break-word;
+            word-break: break-all;
+            background-color: rgba(0, 255, 0, 0.05);
+            color: var(--primary-color);
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        body.dark-mode .output-box {
+            background-color: rgba(0, 255, 255, 0.05);
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid var(--primary-color);
+            background-color: var(--primary-color);
+            color: var(--text-dark);
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            transition: var(--transition);
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        body.dark-mode .btn {
+            background-color: transparent;
+            color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 255, 0, 0.4);
+        }
+
+        body.dark-mode .btn:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+            color: var(--bg-dark);
+            box-shadow: 0 8px 20px rgba(255, 0, 255, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        body.dark-mode .btn-secondary {
+            color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-color);
+            color: var(--text-dark);
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+        }
+
+        body.dark-mode .btn-secondary:hover {
+            background-color: var(--accent-color);
+            color: var(--bg-dark);
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: var(--text-dark);
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(0, 255, 0, 0.3);
+        }
+
+        body.dark-mode .cta-button {
+            box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 255, 0, 0.5);
+        }
+
+        body.dark-mode .cta-button:hover {
+            box-shadow: 0 8px 25px rgba(0, 255, 255, 0.5);
+        }
+
+        /* ===== CONTENT CARDS ===== */
+        .content-card {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .content-card {
+            background-color: var(--bg-dark-card);
+            border-color: var(--border-dark);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .content-card:hover {
+            box-shadow: var(--hover-shadow);
+            border-color: var(--primary-color);
+        }
+
+        body.dark-mode .content-card:hover {
+            border-color: var(--accent-color);
+        }
+
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: var(--text-dark);
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        body.dark-mode h2 {
+            color: var(--accent-color);
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        body.dark-mode h3 {
+            color: var(--text-dark-light);
+        }
+
+        .subsection {
+            background-color: rgba(0, 255, 0, 0.03);
+            border-left: 4px solid var(--primary-color);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .subsection {
+            background-color: rgba(0, 255, 0, 0.05);
+            border-left-color: var(--accent-color);
+        }
+
+        .subsection:hover {
+            background-color: rgba(0, 255, 0, 0.08);
+            border-left-color: var(--secondary-color);
+            padding-left: 25px;
+        }
+
+        body.dark-mode .subsection:hover {
+            background-color: rgba(0, 255, 255, 0.08);
+        }
+
+        p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        body.dark-mode p {
+            color: var(--text-dark-lighter);
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            color: var(--text-light);
+        }
+
+        body.dark-mode li {
+            color: var(--text-dark-lighter);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(0, 255, 0, 0.1), rgba(255, 0, 255, 0.1));
+            border: 2px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        body.dark-mode .highlight-box {
+            background: linear-gradient(135deg, rgba(0, 255, 0, 0.05), rgba(255, 0, 255, 0.05));
+            border-color: var(--secondary-color);
+        }
+
+        .highlight-box strong {
+            color: var(--primary-color);
+        }
+
+        body.dark-mode .highlight-box strong {
+            color: var(--secondary-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: var(--text-dark);
+            padding: 12px;
+            text-align: left;
+            font-weight: 700;
+        }
+
+        body.dark-mode th {
+            background-color: var(--secondary-color);
+            color: var(--bg-dark);
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        body.dark-mode td {
+            border-bottom-color: var(--border-dark);
+        }
+
+        tr:hover {
+            background-color: rgba(0, 255, 0, 0.05);
+        }
+
+        body.dark-mode tr:hover {
+            background-color: rgba(0, 255, 0, 0.08);
+        }
+
+        /* ===== SCROLL TO TOP BUTTON ===== */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary-color);
+            color: var(--text-dark);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(0, 255, 0, 0.4);
+            z-index: 999;
+        }
+
+        body.dark-mode .scroll-to-top {
+            background-color: var(--secondary-color);
+            color: var(--bg-dark);
+            box-shadow: 0 4px 15px rgba(255, 0, 255, 0.4);
+        }
+
+        .scroll-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 255, 0, 0.6);
+        }
+
+        body.dark-mode .scroll-to-top:hover {
+            box-shadow: 0 8px 25px rgba(255, 0, 255, 0.6);
+        }
+
+        .scroll-to-top.show {
+            display: flex;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--bg-white);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            border-top: 2px solid var(--primary-color);
+        }
+
+        body.dark-mode footer {
+            background-color: var(--bg-dark-card);
+            border-top-color: var(--accent-color);
+        }
+
+        footer p {
+            color: var(--bg-white);
+        }
+
+        body.dark-mode footer p {
+            color: var(--text-dark-light);
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            .hero {
+                padding: 40px 20px;
+                margin: 30px auto;
+            }
+
+            .content-card {
+                padding: 25px;
+            }
+
+            h2 {
+                font-size: 26px;
+            }
+
+            h3 {
+                font-size: 18px;
+            }
+
+            nav {
+                padding: 0 15px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            .scroll-to-top {
+                width: 45px;
+                height: 45px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            h3 {
+                font-size: 16px;
+            }
+
+            .hero {
+                padding: 30px 15px;
+                margin: 20px auto;
+            }
+
+            .content-card {
+                padding: 20px;
+                margin: 25px 0;
+            }
+
+            .hero-subtitle {
+                font-size: 16px;
+            }
+
+            main {
+                padding: 0 15px;
+            }
+
+            .cursed-generator {
+                padding: 20px;
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+
+            table {
+                font-size: 14px;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-card {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        /* ===== SMOOTH SCROLLING ===== */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="#" class="logo">✦ CURSED ✦</a>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Cursed Text Generator</h1>
+                <p class="hero-subtitle">Create Glitch, Zalgo, and Weird Unicode Text Easily</p>
+                
+                <!-- CURSED TEXT GENERATOR TOOL -->
+                <div class="cursed-generator">
+                    <h3>⚡ Generate Your Cursed Text</h3>
+                    
+                    <div class="input-group">
+                        <label for="textInput">Enter Your Text:</label>
+                        <input 
+                            type="text" 
+                            id="textInput" 
+                            placeholder="Type something cool here..." 
+                            maxlength="100"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label>Choose Style:</label>
+                        <div class="style-buttons">
+                            <button class="style-btn active" data-style="light">Light Glitch</button>
+                            <button class="style-btn" data-style="medium">Medium Glitch</button>
+                            <button class="style-btn" data-style="heavy">Heavy Zalgo</button>
+                            <button class="style-btn" data-style="extreme">Extreme</button>
+                        </div>
+                    </div>
+
+                    <div class="output-group">
+                        <label for="outputBox">Your Cursed Text:</label>
+                        <div class="output-box" id="outputBox">Generated text will appear here...</div>
+                    </div>
+
+                    <div class="button-group">
+                        <button class="btn" id="generateBtn">Generate</button>
+                        <button class="btn btn-secondary" id="copyBtn">Copy</button>
+                    </div>
+                </div>
+
+                <button class="cta-button">Start Creating Now</button>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION SECTION -->
+        <section class="content-card">
+            <h2>What is a Cursed Text Generator and How Does It Work?</h2>
+            <p>You've probably seen strange text online that looks broken, glitchy, or even a little cursed. It shows up in usernames, bios, and memes, and it grabs attention fast. That odd-looking style is not random. It comes from a tool called a cursed text generator.</p>
+            <p>A <a href="https://cursedtextgenerator.net/" target="_blank" style="color:#ff006e;">cursed text generator</a> lets you create glitch, Zalgo, and weird Unicode text in seconds. You type normal words, and the tool converts them into distorted characters you can copy and paste anywhere. People use it for social media bios, gaming names, memes, and chat messages.</p>
+        </section>
+
+        <!-- HOW DOES UNICODE CREATE GLITCH TEXT -->
+        <section class="content-card">
+            <h2>How Does Unicode Create Glitch Text?</h2>
+            <div class="subsection">
+                <h3>Unicode Creates Glitch Text by Adding Combining Characters</h3>
+                <p>Unicode creates glitch text by adding combining characters to base letters. These combining marks do not stand alone. Instead, they attach to a letter and change its appearance.</p>
+                <p>For example:</p>
+                <div class="highlight-box">
+                    <strong>Normal text:</strong> hello<br>
+                    <strong>Glitched text:</strong> h̴e̷l̶l̴o̵
+                </div>
+                <p>Each letter has extra marks attached. Because of this, the text looks distorted.</p>
+                <p>Also, these marks can stack. So, the more marks added, the more intense the effect becomes. That is why some cursed text looks mild, while others look unreadable.</p>
+            </div>
+        </section>
+
+        <!-- WHY IS IT CALLED ZALGO TEXT -->
+        <section class="content-card">
+            <h2>Why is it Called Zalgo Text?</h2>
+            <div class="subsection">
+                <h3>Understanding Zalgo Text Origin and Characteristics</h3>
+                <p>Zalgo text is a type of cursed text that looks chaotic and overloaded. The name "Zalgo" comes from internet culture. It refers to text that appears corrupted or unstable.</p>
+                <p>Zalgo text often uses:</p>
+                <ul>
+                    <li>Upper marks (above letters)</li>
+                    <li>Lower marks (below letters)</li>
+                    <li>Middle marks (through letters)</li>
+                </ul>
+                <p>Because of this mix, the text spreads in all directions. As a result, it creates a creepy or glitchy visual style.</p>
+                <div class="highlight-box">
+                    <strong>Quick answer:</strong> Zalgo text is distorted Unicode text with stacked combining marks above, below, and through letters.
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY DO PEOPLE USE CURSED TEXT GENERATOR -->
+        <section class="content-card">
+            <h2>Why Do People Use a Cursed Text Generator Online?</h2>
+            <div class="subsection">
+                <h3>Main Reasons for Using Cursed Text</h3>
+                <p>People use a cursed text generator mainly to stand out. Normal text looks plain, while glitch text grabs attention fast.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Where is Cursed Text Commonly Used?</h3>
+                <p>Cursed text appears in many online places. For example:</p>
+                <ul>
+                    <li>Social media bios (Instagram, TikTok, Twitter)</li>
+                    <li>Gaming usernames (Free Fire, PUBG, Discord)</li>
+                    <li>Meme captions</li>
+                    <li>Chat messages</li>
+                </ul>
+                <p>In each case, the goal is simple. The user wants their text to look unique.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Does Cursed Text Improve Visibility?</h3>
+                <p>Yes, cursed text can improve visibility in some cases. It looks different from regular text, so people notice it quickly. However, it does not help with search rankings.</p>
+                <p>Search engines focus on readable text. Glitched text is harder to process. So, it works better for style, not for SEO.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Is Cursed Text Safe to Use?</h3>
+                <p>Yes, cursed text is safe because it uses standard Unicode characters. However, some platforms may limit how it appears. For example, certain apps may not display all combining marks correctly.</p>
+                <p>Also, too much distortion can make text unreadable. So, balance is important.</p>
+                <div class="highlight-box">
+                    <strong>Quick answer:</strong> People use cursed text to make bios, usernames, and messages look unique and eye-catching.
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW TO USE CURSED TEXT GENERATOR -->
+        <section class="content-card">
+            <h2>How to Use a Cursed Text Generator Step by Step?</h2>
+            <div class="subsection">
+                <h3>Using a Cursed Text Generator is Simple</h3>
+                <p>Using a cursed text generator is simple. You do not need technical skills.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>What are the Basic Steps?</h3>
+                <p>Follow these steps:</p>
+                <ol>
+                    <li>Open a cursed text generator tool</li>
+                    <li>Type your normal text</li>
+                    <li>Choose a glitch style (Zalgo, messy, light glitch)</li>
+                    <li>Copy the generated text</li>
+                    <li>Paste it where you want</li>
+                </ol>
+                <p>That's it. The process takes only a few seconds.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>What Types of Styles Can You Choose?</h3>
+                <p>Most tools offer different styles. For example:</p>
+                <ul>
+                    <li>Light glitch (small distortion)</li>
+                    <li>Medium glitch (balanced effect)</li>
+                    <li>Heavy Zalgo (extreme distortion)</li>
+                </ul>
+                <p>Each style changes how many marks are added. So, you can control how readable the text stays.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Can You Customize Cursed Text?</h3>
+                <p>Yes, many tools allow customization. You can adjust:</p>
+                <ul>
+                    <li>Number of marks</li>
+                    <li>Position (top, middle, bottom)</li>
+                    <li>Intensity</li>
+                </ul>
+                <p>Because of this, you can create text that fits your need. For example, a gaming username may use heavy glitch, while a bio may use a lighter style.</p>
+                <div class="highlight-box">
+                    <strong>Quick answer:</strong> Type text, pick a style, copy the result, and paste it anywhere.
+                </div>
+            </div>
+        </section>
+
+        <!-- WHERE CAN YOU USE CURSED TEXT -->
+        <section class="content-card">
+            <h2>Where Can You Use Cursed Text Without Issues?</h2>
+            <div class="subsection">
+                <h3>Which Platforms Support Cursed Text?</h3>
+                <p>You can use cursed text on most platforms, but some limits exist.</p>
+                <p>Most modern platforms support Unicode. So, cursed text works on:</p>
+                <ul>
+                    <li>Instagram</li>
+                    <li>TikTok</li>
+                    <li>Twitter (X)</li>
+                    <li>Discord</li>
+                    <li>WhatsApp</li>
+                </ul>
+                <p>However, the display may vary. Some apps compress or ignore certain marks.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Where Should You Avoid Heavy Glitch Text?</h3>
+                <p>You should avoid heavy glitch text in places that need clarity. For example:</p>
+                <ul>
+                    <li>Emails</li>
+                    <li>Professional profiles</li>
+                    <li>Website content</li>
+                </ul>
+                <p>Because readability matters in these areas, distorted text can confuse users.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Does Cursed Text Affect Accessibility?</h3>
+                <p>Yes, it can affect accessibility. Screen readers may struggle with combining marks. As a result, users who rely on assistive tools may not understand the text.</p>
+                <p>So, use cursed text carefully when accessibility is important.</p>
+                <div class="highlight-box">
+                    <strong>Quick answer:</strong> Use cursed text on social platforms, but avoid it where readability matters.
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW DOES CURSED TEXT COMPARE -->
+        <section class="content-card">
+            <h2>How Does Cursed Text Compare With Normal Styled Text Tools?</h2>
+            <div class="subsection">
+                <h3>What Makes Cursed Text Unique?</h3>
+                <p>Cursed text is different from standard text styling tools.</p>
+                <p>Cursed text uses Unicode combining marks. In contrast, normal tools use:</p>
+                <ul>
+                    <li>Bold fonts</li>
+                    <li>Italics</li>
+                    <li>Decorative fonts</li>
+                </ul>
+                <p>Because of this, cursed text looks more chaotic.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Comparison Table</h3>
+                <table>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Cursed Text Generator</th>
+                        <th>Normal Text Tools</th>
+                    </tr>
+                    <tr>
+                        <td>Style type</td>
+                        <td>Glitch, Zalgo</td>
+                        <td>Clean styles</td>
+                    </tr>
+                    <tr>
+                        <td>Readability</td>
+                        <td>Low to medium</td>
+                        <td>High</td>
+                    </tr>
+                    <tr>
+                        <td>Use case</td>
+                        <td>Memes, bios</td>
+                        <td>Professional text</td>
+                    </tr>
+                    <tr>
+                        <td>Unicode usage</td>
+                        <td>Heavy</td>
+                        <td>Light</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="subsection">
+                <h3>When Should You Choose Cursed Text?</h3>
+                <p>Use cursed text when you want attention and uniqueness. However, avoid it when clarity is required.</p>
+                <div class="highlight-box">
+                    <strong>Quick answer:</strong> Cursed text is chaotic and eye-catching, while normal tools focus on clean styling.
+                </div>
+            </div>
+        </section>
+
+        <!-- BEST PRACTICES -->
+        <section class="content-card">
+            <h2>What are the Best Practices for Using Cursed Text Generator?</h2>
+            <div class="subsection">
+                <h3>You Should Use Cursed Text Carefully to Get the Best Results</h3>
+                <p>Using a cursed text generator is simple, but you should follow best practices to maximize impact.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>How Much Distortion is Ideal?</h3>
+                <p>Moderate distortion works best. It keeps the text readable while still looking unique.</p>
+                <p>Too much distortion can:</p>
+                <ul>
+                    <li>Break readability</li>
+                    <li>Confuse users</li>
+                    <li>Reduce engagement</li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Where Should You Place Cursed Text?</h3>
+                <p>Use it in small sections. For example:</p>
+                <ul>
+                    <li>Username</li>
+                    <li>Bio headline</li>
+                    <li>Meme title</li>
+                </ul>
+                <p>Avoid using it in long paragraphs.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Tips for Better Results</h3>
+                <ul>
+                    <li>Keep text short</li>
+                    <li>Use light glitch for bios</li>
+                    <li>Test on different platforms</li>
+                    <li>Avoid overuse</li>
+                </ul>
+                <p>Because of these steps, your text stays effective.</p>
+                <div class="highlight-box">
+                    <strong>Quick answer:</strong> Use moderate glitch, keep it short, and test visibility across platforms.
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs SECTION -->
+        <section class="content-card">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="subsection">
+                <h3>What is a Cursed Text Generator Used For?</h3>
+                <p>A cursed text generator is used to create distorted Unicode text for online use. People apply it in bios, usernames, and memes. It helps text look different and grab attention quickly. However, it is mostly for style, not for professional use.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Is Cursed Text the Same as Fancy Text?</h3>
+                <p>No, cursed text is not the same as fancy text. Fancy text uses clean Unicode fonts, while cursed text uses combining marks. As a result, cursed text looks messy, while fancy text remains readable and structured.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Can I Use Cursed Text on Instagram?</h3>
+                <p>Yes, you can use cursed text on Instagram. It works in bios, captions, and usernames. However, heavy glitch text may not display properly on all devices. So, it is better to use a moderate style.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Does Cursed Text Affect SEO?</h3>
+                <p>Cursed text does not help SEO. Search engines prefer clear and readable content. Glitched text is harder to process, so it should not be used in main website content. It works better for social media styling.</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Why Does Cursed Text Look Broken?</h3>
+                <p>Cursed text looks broken because it uses combining Unicode marks. These marks stack around letters and create distortion. When many marks are added, the text becomes chaotic and hard to read.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button class="scroll-to-top" id="scrollToTopBtn" title="Go to top">↑</button>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 <a href="https://cursed-text.vercel.app/" target="_blank" style="color:#ff006e;">Cursed Text Generator</a>. All rights reserved. | Created with ✦ and Unicode magic</p>
+    </footer>
+
+    <script>
+        // ===== THEME TOGGLE =====
+        const themeToggle = document.getElementById('themeToggle');
+        const htmlElement = document.documentElement;
+        const savedTheme = localStorage.getItem('theme') || 'light';
+
+        if (savedTheme === 'dark') {
+            document.body.classList.add('dark-mode');
+            themeToggle.textContent = '☀️';
+        }
+
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const isDarkMode = document.body.classList.contains('dark-mode');
+            themeToggle.textContent = isDarkMode ? '☀️' : '🌙';
+            localStorage.setItem('theme', isDarkMode ? 'dark' : 'light');
+        });
+
+        // ===== CURSED TEXT GENERATOR =====
+        const textInput = document.getElementById('textInput');
+        const generateBtn = document.getElementById('generateBtn');
+        const copyBtn = document.getElementById('copyBtn');
+        const outputBox = document.getElementById('outputBox');
+        const styleButtons = document.querySelectorAll('.style-btn');
+
+        let currentStyle = 'light';
+
+        // Unicode combining marks
+        const marks = {
+            upper: ['̴', '̵', '̶', '̷', '̸', '̹', '̺', '̻', '̼', '̽', '̾', '̿', '̀', '́', '͂', '̓', '̈́', 'ͅ'],
+            lower: ['̖', '̗', '̘', '̙', '̜', '̝', '̞', '̟', '̠', '̢', '̣', '̤', '̥', '̦', '̨', '̩', '̪', '̫', '̬', '̭', '̮', '̯'],
+            middle: ['̴', '̵', '̶', '̷', '̸']
+        };
+
+        function generateCursedText(text, style) {
+            let result = '';
+            
+            for (let char of text) {
+                result += char;
+                
+                if (char.trim() !== '') {
+                    switch(style) {
+                        case 'light':
+                            result += marks.upper[Math.floor(Math.random() * 4)];
+                            break;
+                        case 'medium':
+                            result += marks.upper[Math.floor(Math.random() * 9)];
+                            result += marks.lower[Math.floor(Math.random() * 9)];
+                            break;
+                        case 'heavy':
+                            for (let i = 0; i < 2; i++) {
+                                result += marks.upper[Math.floor(Math.random() * marks.upper.length)];
+                            }
+                            result += marks.lower[Math.floor(Math.random() * marks.lower.length)];
+                            break;
+                        case 'extreme':
+                            for (let i = 0; i < 3; i++) {
+                                result += marks.upper[Math.floor(Math.random() * marks.upper.length)];
+                            }
+                            for (let i = 0; i < 2; i++) {
+                                result += marks.lower[Math.floor(Math.random() * marks.lower.length)];
+                            }
+                            break;
+                    }
+                }
+            }
+            
+            return result;
+        }
+
+        generateBtn.addEventListener('click', () => {
+            const text = textInput.value.trim();
+            if (text) {
+                const cursedText = generateCursedText(text, currentStyle);
+                outputBox.textContent = cursedText;
+            } else {
+                outputBox.textContent = 'Please enter some text first...';
+            }
+        });
+
+        copyBtn.addEventListener('click', () => {
+            const text = outputBox.textContent;
+            if (text !== 'Generated text will appear here...' && text !== 'Please enter some text first...') {
+                navigator.clipboard.writeText(text).then(() => {
+                    copyBtn.textContent = '✓ Copied!';
+                    setTimeout(() => {
+                        copyBtn.textContent = 'Copy';
+                    }, 2000);
+                });
+            }
+        });
+
+        textInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                generateBtn.click();
+            }
+        });
+
+        styleButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                styleButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentStyle = btn.dataset.style;
+                
+                const text = textInput.value.trim();
+                if (text) {
+                    const cursedText = generateCursedText(text, currentStyle);
+                    outputBox.textContent = cursedText;
+                }
+            });
+        });
+
+        // ===== SCROLL TO TOP BUTTON =====
+        const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        });
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // ===== CTA BUTTON =====
+        const ctaButton = document.querySelector('.cta-button');
+        ctaButton.addEventListener('click', () => {
+            textInput.focus();
+            textInput.scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
